@@ -16,7 +16,7 @@ QuizApp is a full-stack quiz application with a Node.js/Express backend, MongoDB
 
    ```bash
    cd backend
-   npm install
+   npm ci
    ```
 
 3. Copy the root environment template and provide local development values:
